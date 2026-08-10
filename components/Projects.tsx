@@ -31,7 +31,6 @@ const projects: Project[] = [
     role: "Final Thesis — ICAICTA Paper Conference 2026",
     tags: ["Python", "PyTorch", "YOLOX", "Deep OC-SORT", "OSNet ReID", "TrackEval"],
     category: "AI/ML",
-    github: "https://github.com/stevanza",
     highlight: true,
   },
   {
@@ -42,7 +41,7 @@ const projects: Project[] = [
     role: "Notebook & model implementation",
     tags: ["Python", "TensorFlow", "CNN-BiLSTM", "Attention", "Librosa", "Mel-Spectrogram"],
     category: "AI/ML",
-    github: "https://github.com/stevanza",
+    demo: "https://colab.research.google.com/drive/1GpS37ZYSFmpNS2-6x_2mLpyf-yM8c8vp?usp=drive_link",
   },
   {
     title: "Face Recognition — CASIA Dataset",
@@ -51,7 +50,7 @@ const projects: Project[] = [
       "Comparison of three approaches for large-scale face classification: a CNN trained from scratch (200 classes, 50.85% acc), ResNet-50 transfer learning (100 classes, 82.08% acc, F1 0.8229), and ArcFace with a ResNet-50 backbone producing 512-d embeddings (Top-1 50.08%, Top-5 72.22%, macro AUC 0.9557) visualised with t-SNE.",
     tags: ["Python", "TensorFlow", "PyTorch", "ResNet-50", "ArcFace", "t-SNE"],
     category: "AI/ML",
-    github: "https://github.com/stevanza",
+    demo: "https://colab.research.google.com/drive/1i43Y6UtLGd5-0OaFCEXczgpo6XTuolJc?usp=sharing",
   },
   {
     title: "Human Action Recognition — UCF-101",
@@ -61,6 +60,7 @@ const projects: Project[] = [
     role: "Deep Learning coursework — model & evaluation",
     tags: ["Python", "PyTorch", "3D-ResNet-18", "UCF-101", "Transfer Learning", "Video Classification"],
     category: "AI/ML",
+    demo: "https://colab.research.google.com/drive/1GpS37ZYSFmpNS2-6x_2mLpyf-yM8c8vp?usp=sharing",
   },
   {
     title: "Fraud Detection with Explainable AI",
@@ -80,7 +80,9 @@ const projects: Project[] = [
     role: "AI Engineer — Best Project Award, UBS Internship Batch 2025",
     tags: ["Python", "CLIP (OpenAI)", "CBIR", "Deep Learning", "Computer Vision"],
     category: "AI/ML",
-    github: "https://github.com/stevanza",
+    github: "https://github.com/stevanza/UBS_Image_Retrieval",
+    demo: "https://www.canva.com/design/DAHAI--Q8lg/e9WGcMtFHe1-QDkCOuTSbA/edit",
+    demoLabel: "View Demo",
     highlight: true,
   },
   {
@@ -91,7 +93,8 @@ const projects: Project[] = [
     role: "Internship project — Bank Indonesia",
     tags: ["Python", "BERT", "Hugging Face", "NLP", "Tableau"],
     category: "AI/ML",
-    demo: "https://github.com/stevanza",
+    demo: "https://canva.link/dtb5pzadjxzk4t1",
+    demoLabel: "Bank Indonesia Sentiment Analysis Report",
   },
   {
     title: "Sentiment Analysis — Amazon Reviews",
@@ -100,7 +103,7 @@ const projects: Project[] = [
       "Sentiment analysis on Amazon clothing product reviews using Naive Bayes. Covers data preprocessing, feature extraction, and model evaluation.",
     tags: ["Python", "Naive Bayes", "NLTK", "scikit-learn", "NLP"],
     category: "AI/ML",
-    demo: "https://github.com/stevanza",
+    demo: "https://colab.research.google.com/drive/1l1KFAwDmLtpRlTtUX7o5Fs5rTyxjeb_Z?usp=sharing",
   },
   {
     title: "Binary Classification — CRISPR Off-Target",
@@ -109,7 +112,7 @@ const projects: Project[] = [
       "Binary classification of off-target activities in CRISPR gene editing using BERT, helping researchers identify risks in the gene editing process.",
     tags: ["Python", "BERT", "Deep Learning", "Bioinformatics", "Hugging Face"],
     category: "AI/ML",
-    demo: "https://github.com/stevanza",
+    demo: "https://colab.research.google.com/drive/1JFl5UGMlS8674CNjm-NO2O4XS5oRE3MF?usp=sharing",
   },
   // DevOps
   {
@@ -120,6 +123,8 @@ const projects: Project[] = [
     role: "Application Development Intern — Indonesia Stock Exchange (IDX)",
     tags: ["Docker", "Kubernetes", "Jenkins", "SonarQube", "Nexus", "Bitbucket", "Express.js"],
     category: "DevOps",
+    demo: "https://canva.link/u76g761d2gxu6uf",
+    demoLabel: "IDX DevSecOps Documentation", 
     highlight: true,
   },
   // Fullstack
@@ -130,7 +135,7 @@ const projects: Project[] = [
       "Interactive outfit-matching full-stack web app. Users can mix & match clothing items with smart recommendations. Built with Next.js frontend and Express.js backend.",
     tags: ["Next.js", "Express.js", "REST API", "UI/UX"],
     category: "Fullstack",
-    github: "https://github.com/stevanza/MyOutfit-Backend",
+    github: "https://github.com/stevanza/MYOutfit-Frontend",
   },
   {
     title: "Goat News",
@@ -139,7 +144,7 @@ const projects: Project[] = [
       "Modern news publishing platform with authentication, article management, and responsive design. Built with Next.js, Tailwind CSS, and Clerk authentication.",
     tags: ["Next.js", "Tailwind CSS", "Clerk", "TypeScript"],
     category: "Fullstack",
-    github: "https://github.com/stevanza",
+    github: "https://github.com/stevanza/Goat-News",
   },
   {
     title: "Chatarsis Empire",
@@ -148,7 +153,7 @@ const projects: Project[] = [
       "Online clothing shop with complete product browsing and checkout features. Vue.js frontend with an Express.js backend and REST API.",
     tags: ["Vue.js", "Express.js", "Node.js", "REST API"],
     category: "Fullstack",
-    github: "https://github.com/stevanza",
+    github: "https://github.com/gayubrw/catharsis_empire",
   },
   {
     title: "Gian Motor's",
@@ -157,7 +162,7 @@ const projects: Project[] = [
       "Complete web system for managing a motorcycle repair shop — service records, parts inventory, and customer management. Built with Laravel.",
     tags: ["Laravel", "PHP", "MySQL", "Bootstrap"],
     category: "Fullstack",
-    github: "https://github.com/stevanza",
+    github: "https://github.com/stevanza/tugas-individu-stevanza",
   },
   // Competition
   {
@@ -168,7 +173,7 @@ const projects: Project[] = [
     role: "Team Leader — Bank Indonesia Digdaya Hackathon 2026",
     tags: ["Next.js", "React Three Fiber", "Node.js", "Express", "MongoDB", "Gamification"],
     category: "Competition",
-    github: "https://github.com/stevanza",
+    github: "https://github.com/stevanza/karma_quest",
     highlight: true,
   },
   {
@@ -179,7 +184,7 @@ const projects: Project[] = [
     role: "Team Leader - Findit Hackathon 2025",
     tags: ["Python", "Random Forest", "scikit-learn", "Feature Engineering"],
     category: "Competition",
-    demo: "https://github.com/stevanza",
+    demo: "https://colab.research.google.com/drive/1FGpIR3XZlQoj0zxS_1s-w0jP8TX_-F3w?usp=sharing",
   },
   {
     title: "NodeWatch",
@@ -190,6 +195,8 @@ const projects: Project[] = [
     tags: ["AI", "Fintech", "Backend", "Security", "Node.js"],
     category: "Competition",
     github: "https://github.com/stevanza/nodewatch",
+    demo: "https://www.canva.com/design/DAGuDA-mUh4/03pZxAWeE1HIBPf0uh8vRQ/edit?ui=eyJEIjp7IlAiOnsiQiI6ZmFsc2V9fX0",
+    demoLabel: "View Pitch Deck",
     highlight: true,
   },
   // Game
@@ -210,7 +217,7 @@ const projects: Project[] = [
       "Temple Run–inspired 3D endless runner game built entirely in the browser using Three.js. Features procedurally generated track segments and obstacle spawning.",
     tags: ["Three.js", "JavaScript", "3D", "WebGL"],
     category: "Game",
-    github: "https://github.com/stevanza",
+    github: "https://github.com/stevanza/three.js",
   },
   // Mobile
   {
